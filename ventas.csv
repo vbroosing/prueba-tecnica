@@ -1,3 +1,4 @@
+id	dte	id_cliente	id_vendedor	total_dte	estado	descripcion
 1	10001	191	15	650631	Entregado	2x Disco Duro Externo 2TB, 3x Mouse Ergonómico Inalámbrico, 2x Silla de Escritorio Ergonómica, 1x Escáner de Documentos Portátil
 2	10004	109	3	903198	Entregado	2x Escáner de Documentos Portátil, 1x Mouse Ergonómico Inalámbrico, 1x Auriculares con Micrófono USB, 2x Impresora Láser Multifuncional
 3	10007	76	10	231213	Entregado	2x Escáner de Documentos Portátil, 2x Memoria RAM 16GB DDR4, 1x Mouse Ergonómico Inalámbrico, 3x Silla de Escritorio Ergonómica
